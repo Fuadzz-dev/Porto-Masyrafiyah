@@ -1162,7 +1162,7 @@ a.ulink:hover {
   left: 596px;
   top: 96px;
   width: 724px;
-  height: 492px;
+  height: 528px;
   background: var(--card);
   border-radius: var(--r-card);
   box-shadow: var(--shadow-card);
@@ -1250,20 +1250,20 @@ a.ulink:hover {
 .edu-card__rows {
   position: absolute;
   left: 48px;
-  top: 206px;
+  top: 202px;
   width: 628px;
   border-bottom: 1px solid var(--rule);
   z-index: 1;
 }
 .edu-row {
   position: relative;
-  height: 68px;
+  height: 64px;
   border-top: 1px solid var(--rule);
 }
 .edu-row__icon {
   position: absolute;
   left: 0;
-  top: 13px;
+  top: 11px;
   width: 42px;
   height: 42px;
   border-radius: 50%;
@@ -1279,7 +1279,7 @@ a.ulink:hover {
 .edu-row__title {
   position: absolute;
   left: 54px;
-  top: 9px;
+  top: 6px;
   font: 400 22px/1.14 var(--font-display);
   letter-spacing: -0.396px;
   color: var(--ink);
@@ -1288,16 +1288,16 @@ a.ulink:hover {
 .edu-row__desc {
   position: absolute;
   left: 54px;
-  top: 40px;
-  width: 360px;
+  top: 32px;
+  width: 400px;
   font: 400 14px/1.5 var(--font-body);
   color: var(--ink-2);
 }
 .edu-row__status {
   position: absolute;
   right: 0;
-  top: 12px;
-  width: 136px;
+  top: 8px;
+  width: 150px;
   text-align: right;
   font: 400 13px/1.55 var(--font-body);
   color: color-mix(in srgb, var(--hue) 62%, var(--ink));
@@ -1305,7 +1305,7 @@ a.ulink:hover {
 .edu-card__foot {
   position: absolute;
   left: 50px;
-  top: 436px;
+  top: 470px;
   display: flex;
   align-items: center;
   gap: 5px;
@@ -2266,7 +2266,7 @@ html {
     max-width: 320px;
     font-size: 15px;
     line-height: 1.6;
-    white-space: nowrap;
+    white-space: normal;
   }
   .edu__bunga {
     left: 133px;
@@ -2332,7 +2332,8 @@ html {
     top: auto;
     margin-top: 156px;
     width: 100%;
-    height: 464px;
+    height: auto;
+    padding: 26px 22px 24px;
   }
   .ribbon--edu-card {
     height: 4px;
@@ -2375,69 +2376,83 @@ html {
     height: 9px;
   }
   .edu-card__chip {
-    left: 22px;
-    top: 26px;
-    width: 110px;
+    position: static;
+    width: auto;
     height: 26px;
+    padding: 0 12px;
     font-size: 12px;
     line-height: 1.6;
   }
   .edu-card__title {
-    left: 22px;
-    top: 64px;
-    width: 306px;
+    position: static;
+    width: auto;
+    margin-top: 12px;
     font-size: 30px;
     line-height: 1.14;
     letter-spacing: -0.54px;
+    white-space: normal;
   }
   .edu-card__intro {
-    left: 22px;
-    top: 110px;
-    width: 306px;
+    position: static;
+    width: auto;
+    margin-top: 10px;
     font-size: 15px;
     line-height: 1.6;
   }
   .edu-card__rows {
-    left: 22px;
-    top: 184px;
-    width: 298px;
+    position: static;
+    width: auto;
+    margin-top: 18px;
   }
   .edu-row {
-    height: 72px;
+    height: auto;
+    padding: 12px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
   }
   .edu-row__icon {
-    left: 0;
-    top: 16px;
+    position: static;
+    flex: none;
+    margin-top: 2px;
     width: 38px;
     height: 38px;
+  }
+  .edu-row__text {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-width: 0;
   }
   .edu-row__icon img {
     width: 21px;
     height: 21px;
   }
   .edu-row__title {
-    left: 48px;
-    top: 11px;
-    font-size: 20px;
-    letter-spacing: -0.36px;
+    position: static;
+    font-size: 18px;
+    line-height: 1.2;
+    letter-spacing: -0.32px;
+    white-space: normal;
   }
   .edu-row__desc {
-    left: 48px;
-    top: 37px;
-    width: 240px;
+    position: static;
+    width: auto;
+    margin-top: 2px;
     font-size: 13px;
     line-height: 1.55;
   }
   .edu-row__status {
-    right: 0;
-    top: 13px;
-    width: 96px;
+    position: static;
+    width: auto;
+    margin-top: 3px;
+    text-align: left;
     font-size: 12px;
     line-height: 1.6;
   }
   .edu-card__foot {
-    left: 24px;
-    top: 418px;
+    position: static;
+    margin-top: 18px;
     gap: 6px;
   }
   .edu-card__foot img {

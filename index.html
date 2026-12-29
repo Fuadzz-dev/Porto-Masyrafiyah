@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masyrafiyah — Software Engineer &amp; Frontend Developer</title>
+  <meta name="description"
+    content="Portofolio Masyrafiyah, Software Engineer asal Indonesia yang menyukai design system dan pengembangan frontend.">
+  <meta name="theme-color" content="#F6EFE3">
+  <meta name="color-scheme" content="light">
+  <!-- Ganti https://masyrafiyah.example dengan domain produksi setelah tersedia -->
+  <link rel="canonical" href="https://masyrafiyah.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Masyrafiyah">
+  <meta property="og:title" content="Masyrafiyah — Software Engineer &amp; Frontend Developer">
+  <meta property="og:description"
+    content="Portofolio Masyrafiyah, Software Engineer asal Indonesia yang menyukai design system dan pengembangan frontend.">
+  <meta property="og:url" content="https://masyrafiyah.example/">
+  <meta property="og:image" content="https://masyrafiyah.example/og-image.png">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="760">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Masyrafiyah — Software Engineer &amp; Frontend Developer">
+  <meta name="twitter:description"
+    content="Portofolio Masyrafiyah, Software Engineer asal Indonesia yang menyukai design system dan pengembangan frontend.">
+  <meta name="twitter:image" content="https://masyrafiyah.example/og-image.png">
+  <link rel="icon" href="./public/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./public/fonts/sentient-300.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./public/fonts/sentient-300-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./public/fonts/sentient-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./public/fonts/hanken-grotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+  <script src="./main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#hero">Lewati ke konten utama</a>
+
+  <!-- ============================== NAVBAR ============================== -->
+  <header class="nav" id="top" style="--hd:88">
+    <div class="frame nav__frame">
+      <div class="nav__row">
+        <a class="brand" href="#top" aria-label="Masyrafiyah — kembali ke atas">
+          <span class="brand__disc" aria-hidden="true"><img src="./public/ikon/bunga.svg" alt="" width="20" height="20"></span>
+          <span class="brand__word">Masyrafiyah</span>
+        </a>
+        <a class="btn btn--nav" href="#kontak">Kontak</a>
+      </div>
+      <nav class="nav__links" aria-label="Navigasi utama">
+        <a href="#keahlian">Keahlian</a>
+        <a href="#proyek">Sedang dibangun</a>
+        <a href="#pendidikan">Pendidikan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================== HERO ============================== -->
+    <section class="sec hero" id="hero" style="--hd:853" tabindex="-1" aria-labelledby="hero-title">
+      <svg class="bg bg--d" viewBox="0 0 1440 853" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="hgd0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(150.81 72.18) rotate(24) scale(1568.66 376.24)">
+            <stop offset="0.000" stop-color="#f1bd8a" stop-opacity="0.8264" />
+            <stop offset="0.063" stop-color="#f1bd8a" stop-opacity="0.7569" />
+            <stop offset="0.125" stop-color="#f1bd8a" stop-opacity="0.6890" />
+            <stop offset="0.188" stop-color="#f1bd8a" stop-opacity="0.6228" />
+            <stop offset="0.250" stop-color="#f1bd8a" stop-opacity="0.5585" />
+            <stop offset="0.313" stop-color="#f1bd8a" stop-opacity="0.4961" />
+            <stop offset="0.375" stop-color="#f1bd8a" stop-opacity="0.4357" />
+            <stop offset="0.438" stop-color="#f1bd8a" stop-opacity="0.3775" />
+            <stop offset="0.500" stop-color="#f1bd8a" stop-opacity="0.3215" />
+            <stop offset="0.563" stop-color="#f1bd8a" stop-opacity="0.2680" />
+            <stop offset="0.625" stop-color="#f1bd8a" stop-opacity="0.2173" />
+            <stop offset="0.688" stop-color="#f1bd8a" stop-opacity="0.1695" />
+            <stop offset="0.750" stop-color="#f1bd8a" stop-opacity="0.1251" />
+            <stop offset="0.813" stop-color="#f1bd8a" stop-opacity="0.0845" />
+            <stop offset="0.875" stop-color="#f1bd8a" stop-opacity="0.0487" />
+            <stop offset="0.938" stop-color="#f1bd8a" stop-opacity="0.0189" />
+            <stop offset="1.000" stop-color="#f1bd8a" stop-opacity="0.0000" />
+          </radialGradient>
+          <radialGradient id="hgd1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(1336.94 254) rotate(145.07) scale(988.28 206.56)">
+            <stop offset="0.000" stop-color="#f3abb8" stop-opacity="0.7206" />
+            <stop offset="0.063" stop-color="#f3abb8" stop-opacity="0.6564" />
+            <stop offset="0.125" stop-color="#f3abb8" stop-opacity="0.5941" />
+            <stop offset="0.188" stop-color="#f3abb8" stop-opacity="0.5338" />
+            <stop offset="0.250" stop-color="#f3abb8" stop-opacity="0.4755" />
+            <stop offset="0.313" stop-color="#f3abb8" stop-opacity="0.4193" />
+            <stop offset="0.375" stop-color="#f3abb8" stop-opacity="0.3654" />
+            <stop offset="0.438" stop-color="#f3abb8" stop-opacity="0.3138" />
+            <stop offset="0.500" stop-color="#f3abb8" stop-opacity="0.2647" />
+            <stop offset="0.563" stop-color="#f3abb8" stop-opacity="0.2182" />
+            <stop offset="0.625" stop-color="#f3abb8" stop-opacity="0.1746" />
+            <stop offset="0.688" stop-color="#f3abb8" stop-opacity="0.1342" />
+            <stop offset="0.750" stop-color="#f3abb8" stop-opacity="0.0972" />
+            <stop offset="0.813" stop-color="#f3abb8" stop-opacity="0.0641" />
+            <stop offset="0.875" stop-color="#f3abb8" stop-opacity="0.0357" />
+            <stop offset="0.938" stop-color="#f3abb8" stop-opacity="0.0131" />
+            <stop offset="1.000" stop-color="#f3abb8" stop-opacity="0.0000" />
+          </radialGradient>
+          <radialGradient id="hgd2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(1271.15 813.74) rotate(-148) scale(806.65 427.4)">
+            <stop offset="0.000" stop-color="#a6cdeb" stop-opacity="0.7082" />
+            <stop offset="0.063" stop-color="#a6cdeb" stop-opacity="0.6548" />
+            <stop offset="0.125" stop-color="#a6cdeb" stop-opacity="0.6021" />
+            <stop offset="0.188" stop-color="#a6cdeb" stop-opacity="0.5502" />
+            <stop offset="0.250" stop-color="#a6cdeb" stop-opacity="0.4992" />
+            <stop offset="0.313" stop-color="#a6cdeb" stop-opacity="0.4491" />
+            <stop offset="0.375" stop-color="#a6cdeb" stop-opacity="0.3999" />
+            <stop offset="0.438" stop-color="#a6cdeb" stop-opacity="0.3518" />
+            <stop offset="0.500" stop-color="#a6cdeb" stop-opacity="0.3049" />
+            <stop offset="0.563" stop-color="#a6cdeb" stop-opacity="0.2592" />
+            <stop offset="0.625" stop-color="#a6cdeb" stop-opacity="0.2149" />
+            <stop offset="0.688" stop-color="#a6cdeb" stop-opacity="0.1722" />
+            <stop offset="0.750" stop-color="#a6cdeb" stop-opacity="0.1312" />
+            <stop offset="0.813" stop-color="#a6cdeb" stop-opacity="0.0925" />
+            <stop offset="0.875" stop-color="#a6cdeb" stop-opacity="0.0565" />
+            <stop offset="0.938" stop-color="#a6cdeb" stop-opacity="0.0243" />
+            <stop offset="1.000" stop-color="#a6cdeb" stop-opacity="0.0000" />
+          </radialGradient>
+          <radialGradient id="hgd3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(38.31 825.08) rotate(-17.97) scale(1637.65 122.28)">
+            <stop offset="0.000" stop-color="#f6da8a" stop-opacity="0.6150" />
+            <stop offset="0.063" stop-color="#f6da8a" stop-opacity="0.5617" />
+            <stop offset="0.125" stop-color="#f6da8a" stop-opacity="0.5098" />
+            <stop offset="0.188" stop-color="#f6da8a" stop-opacity="0.4593" />
+            <stop offset="0.250" stop-color="#f6da8a" stop-opacity="0.4104" />
+            <stop offset="0.313" stop-color="#f6da8a" stop-opacity="0.3632" />
+            <stop offset="0.375" stop-color="#f6da8a" stop-opacity="0.3176" />
+            <stop offset="0.438" stop-color="#f6da8a" stop-opacity="0.2739" />
+            <stop offset="0.500" stop-color="#f6da8a" stop-opacity="0.2321" />
+            <stop offset="0.563" stop-color="#f6da8a" stop-opacity="0.1924" />
+            <stop offset="0.625" stop-color="#f6da8a" stop-opacity="0.1549" />
+            <stop offset="0.688" stop-color="#f6da8a" stop-opacity="0.1199" />
+            <stop offset="0.750" stop-color="#f6da8a" stop-opacity="0.0876" />
+            <stop offset="0.813" stop-color="#f6da8a" stop-opacity="0.0584" />
+            <stop offset="0.875" stop-color="#f6da8a" stop-opacity="0.0330" />
+            <stop offset="0.938" stop-color="#f6da8a" stop-opacity="0.0125" />
+            <stop offset="1.000" stop-color="#f6da8a" stop-opacity="0.0000" />
+          </radialGradient>
+        </defs>
+        <rect width="1440" height="853" fill="url(#hgd0)" />
+        <rect width="1440" height="853" fill="url(#hgd1)" />
+        <rect width="1440" height="853" fill="url(#hgd2)" />
+        <rect width="1440" height="853" fill="url(#hgd3)" />
+      </svg>
+      <svg class="bg bg--m" viewBox="0 0 390 944" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="hgm0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(45.39 89.74) rotate(67.06) scale(906.65 210.98)">
+            <stop offset="0.000" stop-color="#f1bd8a" stop-opacity="0.8482" />
+            <stop offset="0.063" stop-color="#f1bd8a" stop-opacity="0.7691" />
+            <stop offset="0.125" stop-color="#f1bd8a" stop-opacity="0.6927" />
+            <stop offset="0.188" stop-color="#f1bd8a" stop-opacity="0.6190" />
+            <stop offset="0.250" stop-color="#f1bd8a" stop-opacity="0.5483" />
+            <stop offset="0.313" stop-color="#f1bd8a" stop-opacity="0.4805" />
+            <stop offset="0.375" stop-color="#f1bd8a" stop-opacity="0.4158" />
+            <stop offset="0.438" stop-color="#f1bd8a" stop-opacity="0.3544" />
+            <stop offset="0.500" stop-color="#f1bd8a" stop-opacity="0.2964" />
+            <stop offset="0.563" stop-color="#f1bd8a" stop-opacity="0.2420" />
+            <stop offset="0.625" stop-color="#f1bd8a" stop-opacity="0.1916" />
+            <stop offset="0.688" stop-color="#f1bd8a" stop-opacity="0.1453" />
+            <stop offset="0.750" stop-color="#f1bd8a" stop-opacity="0.1036" />
+            <stop offset="0.813" stop-color="#f1bd8a" stop-opacity="0.0669" />
+            <stop offset="0.875" stop-color="#f1bd8a" stop-opacity="0.0362" />
+            <stop offset="0.938" stop-color="#f1bd8a" stop-opacity="0.0126" />
+            <stop offset="1.000" stop-color="#f1bd8a" stop-opacity="0.0000" />
+          </radialGradient>
+          <radialGradient id="hgm1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(375.19 251.1) rotate(108.49) scale(706.87 100.58)">
+            <stop offset="0.000" stop-color="#f3abb8" stop-opacity="0.7689" />
+            <stop offset="0.063" stop-color="#f3abb8" stop-opacity="0.6902" />
+            <stop offset="0.125" stop-color="#f3abb8" stop-opacity="0.6150" />
+            <stop offset="0.188" stop-color="#f3abb8" stop-opacity="0.5433" />
+            <stop offset="0.250" stop-color="#f3abb8" stop-opacity="0.4752" />
+            <stop offset="0.313" stop-color="#f3abb8" stop-opacity="0.4108" />
+            <stop offset="0.375" stop-color="#f3abb8" stop-opacity="0.3503" />
+            <stop offset="0.438" stop-color="#f3abb8" stop-opacity="0.2937" />
+            <stop offset="0.500" stop-color="#f3abb8" stop-opacity="0.2411" />
+            <stop offset="0.563" stop-color="#f3abb8" stop-opacity="0.1929" />
+            <stop offset="0.625" stop-color="#f3abb8" stop-opacity="0.1490" />
+            <stop offset="0.688" stop-color="#f3abb8" stop-opacity="0.1098" />
+            <stop offset="0.750" stop-color="#f3abb8" stop-opacity="0.0756" />
+            <stop offset="0.813" stop-color="#f3abb8" stop-opacity="0.0467" />
+            <stop offset="0.875" stop-color="#f3abb8" stop-opacity="0.0237" />
+            <stop offset="0.938" stop-color="#f3abb8" stop-opacity="0.0074" />
+            <stop offset="1.000" stop-color="#f3abb8" stop-opacity="0.0000" />
+          </radialGradient>
+          <radialGradient id="hgm2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(338.24 884.36) rotate(-100.01) scale(599.86 160.73)">
+            <stop offset="0.000" stop-color="#a6cdeb" stop-opacity="0.7213" />
+            <stop offset="0.063" stop-color="#a6cdeb" stop-opacity="0.6664" />
+            <stop offset="0.125" stop-color="#a6cdeb" stop-opacity="0.6124" />
+            <stop offset="0.188" stop-color="#a6cdeb" stop-opacity="0.5592" />
+            <stop offset="0.250" stop-color="#a6cdeb" stop-opacity="0.5069" />
+            <stop offset="0.313" stop-color="#a6cdeb" stop-opacity="0.4556" />
+            <stop offset="0.375" stop-color="#a6cdeb" stop-opacity="0.4054" />
+            <stop offset="0.438" stop-color="#a6cdeb" stop-opacity="0.3563" />
+            <stop offset="0.500" stop-color="#a6cdeb" stop-opacity="0.3084" />
+            <stop offset="0.563" stop-color="#a6cdeb" stop-opacity="0.2618" />
+            <stop offset="0.625" stop-color="#a6cdeb" stop-opacity="0.2167" />
+            <stop offset="0.688" stop-color="#a6cdeb" stop-opacity="0.1733" />
+            <stop offset="0.750" stop-color="#a6cdeb" stop-opacity="0.1318" />
+            <stop offset="0.813" stop-color="#a6cdeb" stop-opacity="0.0926" />
+            <stop offset="0.875" stop-color="#a6cdeb" stop-opacity="0.0564" />
+            <stop offset="0.938" stop-color="#a6cdeb" stop-opacity="0.0241" />
+            <stop offset="1.000" stop-color="#a6cdeb" stop-opacity="0.0000" />
+          </radialGradient>
+          <radialGradient id="hgm3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(-1.74 884.12) rotate(-54.78) scale(325.91 112.33)">
+            <stop offset="0.000" stop-color="#f6da8a" stop-opacity="0.8835" />
+            <stop offset="0.063" stop-color="#f6da8a" stop-opacity="0.8074" />
+            <stop offset="0.125" stop-color="#f6da8a" stop-opacity="0.7332" />
+            <stop offset="0.188" stop-color="#f6da8a" stop-opacity="0.6612" />
+            <stop offset="0.250" stop-color="#f6da8a" stop-opacity="0.5913" />
+            <stop offset="0.313" stop-color="#f6da8a" stop-opacity="0.5236" />
+            <stop offset="0.375" stop-color="#f6da8a" stop-opacity="0.4584" />
+            <stop offset="0.438" stop-color="#f6da8a" stop-opacity="0.3957" />
+            <stop offset="0.500" stop-color="#f6da8a" stop-opacity="0.3357" />
+            <stop offset="0.563" stop-color="#f6da8a" stop-opacity="0.2786" />
+            <stop offset="0.625" stop-color="#f6da8a" stop-opacity="0.2247" />
+            <stop offset="0.688" stop-color="#f6da8a" stop-opacity="0.1742" />
+            <stop offset="0.750" stop-color="#f6da8a" stop-opacity="0.1276" />
+            <stop offset="0.813" stop-color="#f6da8a" stop-opacity="0.0854" />
+            <stop offset="0.875" stop-color="#f6da8a" stop-opacity="0.0485" />
+            <stop offset="0.938" stop-color="#f6da8a" stop-opacity="0.0184" />
+            <stop offset="1.000" stop-color="#f6da8a" stop-opacity="0.0000" />
+          </radialGradient>
+        </defs>
+        <rect width="390" height="944" fill="url(#hgm0)" />
+        <rect width="390" height="944" fill="url(#hgm1)" />
+        <rect width="390" height="944" fill="url(#hgm2)" />
+        <rect width="390" height="944" fill="url(#hgm3)" />
+      </svg>
+      <div class="frame">
+        <h1 class="hero__name" id="hero-title">Masyrafiyah</h1>
+        <p class="hero__tagline">Hi! Saya mengubah kopi jadi kode.</p>
+        <svg class="squiggle hero__squiggle" viewBox="-2.5 -4 229.3 17" fill="none" aria-hidden="true"
+          focusable="false">
+          <path
+            d="M0 4.35 C19.33 -1.45 38.67 10.15 61.87 4.35 C85.07 -1.45 104.4 -1.45 127.6 4.35 C150.8 10.15 170.13 10.15 193.33 4.35 C216.53 -1.45 216.53 1.45 224.27 4.35"
+            stroke="currentColor" stroke-width="4.25" stroke-linecap="round" />
+        </svg>
+        <p class="hero__intro">Software Engineer asal Indonesia yang menyukai design system dan pengembangan frontend.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--lg" href="#kontak">Hubungi saya</a>
+          <a class="ulink hero__projects-link" href="#proyek" style="--ul:var(--rose)">Lihat proyek</a>
+        </div>
+
+        <div class="hero__socials">
+          <span class="hero__social-label" id="social-label">Media sosial</span>
+          <!-- Tombol sosial: From Uiverse.io by vinodjangid07 - https://uiverse.io/vinodjangid07/smart-emu-83
+               MIT License, Copyright (c) vinodjangid07 (Vinod Jangid) -->
+          <ul class="hero__social" aria-labelledby="social-label">
+            <li>
+              <span class="socbtn" data-social="x" data-label="X" aria-label="X">
+                <svg class="socbtn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+              </span>
+            </li>
+            <li>
+              <span class="socbtn" data-social="instagram" data-label="Instagram" aria-label="Instagram">
+                <svg class="socbtn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+              </span>
+            </li>
+            <li>
+              <span class="socbtn" data-social="linkedin" data-label="LinkedIn" aria-label="LinkedIn">
+                <svg class="socbtn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </span>
+            </li>
+            <li>
+              <span class="socbtn" data-social="github" data-label="GitHub" aria-label="GitHub">
+                <svg class="socbtn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__frame">
+          <img class="hero__photo" src="./public/foto/masyrafiyah.jpg" width="468" height="586" alt="Foto Masyrafiyah"
+            fetchpriority="high" decoding="async">
+          <span class="tape hero__tape1" aria-hidden="true"></span>
+          <span class="tape hero__tape2" aria-hidden="true"></span>
+          <span class="sticker hero__sticker-heart" aria-hidden="true"><img src="./public/ikon/hati-hero.svg" alt="" width="26"
+              height="26"></span>
+          <span class="sticker hero__sticker-coffee" aria-hidden="true"><img src="./public/ikon/kopi.svg" alt="" width="34"
+              height="34"></span>
+        </div>
+
+        <img class="deco hero__glint1" src="./public/ikon/kilau-nama.svg" alt="" width="48" height="48" aria-hidden="true">
+        <img class="deco hero__glint2" src="./public/ikon/kilau-kecil-rose.svg" alt="" width="18" height="18"
+          aria-hidden="true">
+      </div>
+    </section>
+
+    <!-- ============================== KEAHLIAN ============================== -->
+    <section class="sec skills" id="keahlian" style="--hd:763" tabindex="-1" aria-labelledby="skills-title">
+      <div class="ribbon ribbon--skills" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="frame">
+        <h2 class="sec-title skills__title" id="skills-title">Keahlian</h2>
+        <svg class="squiggle skills__squiggle" viewBox="-2.5 -4 229.3 17" fill="none" aria-hidden="true"
+          focusable="false">
+          <path
+            d="M0 4.35 C19.33 -1.45 38.67 10.15 61.87 4.35 C85.07 -1.45 104.4 -1.45 127.6 4.35 C150.8 10.15 170.13 10.15 193.33 4.35 C216.53 -1.45 216.53 1.45 224.27 4.35"
+            stroke="currentColor" stroke-width="4.25" stroke-linecap="round" />
+        </svg>
+        <p class="skills__note">Sembilan keahlian, dari antarmuka sampai infrastruktur.</p>
+
+        <ul class="skills__grid" role="list">
+          <li class="skill card" data-hue="blue" style="--hue:var(--blue);--hue-soft:var(--blue-soft)">
+            <span class="skill__ribbon" aria-hidden="true"></span>
+            <span class="skill__icon" aria-hidden="true"><img src="./public/ikon/skill-typescript.svg" alt="" width="34"
+                height="34"></span>
+            <h3 class="skill__name">TypeScript</h3>
+            <p class="skill__cat">Bahasa</p>
+            <span class="skill__index">01</span>
+          </li>
+          <li class="skill card" data-hue="amber" style="--hue:var(--amber);--hue-soft:var(--amber-soft)">
+            <span class="skill__ribbon" aria-hidden="true"></span>
+            <span class="skill__icon" aria-hidden="true"><img src="./public/ikon/skill-aws.svg" alt="" width="34"
+                height="34"></span>
+            <h3 class="skill__name">AWS</h3>
+            <p class="skill__cat">Cloud</p>
+            <span class="skill__index">02</span>
+          </li>
+          <li class="skill card" data-hue="teal" style="--hue:var(--teal);--hue-soft:var(--teal-soft)">
+            <span class="skill__ribbon" aria-hidden="true"></span>
+            <span class="skill__icon" aria-hidden="true"><img src="./public/ikon/skill-react.svg" alt="" width="34"
+                height="34"></span>
+            <h3 class="skill__name">React</h3>
+            <p class="skill__cat">Pustaka</p>
+            <span class="skill__index">03</span>
+          </li>
+          <li class="skill card" data-hue="coral" style="--hue:var(--coral);--hue-soft:var(--coral-soft)">
+            <span class="skill__ribbon" aria-hidden="true"></span>
+            <span class="skill__icon" aria-hidden="true"><img src="./public/ikon/skill-html5.svg" alt="" width="34"
+                height="34"></span>
+            <h3 class="skill__name">HTML5</h3>
+            <p class="skill__cat">Markup</p>
+            <span class="skill__index">04</span>
+          </li>
+          <li class="skill card" data-hue="rose" style="--hue:var(--rose);--hue-soft:var(--rose-soft)">
+            <span class="skill__ribbon" aria-hidden="true"></span>
+            <span class="skill__icon" aria-hidden="true"><img src="./public/ikon/skill-css.svg" alt="" width="34"
+                height="34"></span>
+            <h3 class="skill__name">CSS</h3>
+            <p class="skill__cat">Stylesheet</p>
+            <span class="skill__index">05</span>
+          </li>
+          <li class="skill card" data-hue="sage" style="--hue:var(--sage);--hue-soft:var(--sage-soft)">
+            <span class="skill__ribbon" aria-hidden="true"></span>
+            <span class="skill__icon" aria-hidden="true"><img src="./public/ikon/skill-nodejs.svg" alt="" width="34"
+                height="34"></span>
+            <h3 class="skill__name">Node.js</h3>
+            <p class="skill__cat">Runtime</p>
+            <span class="skill__index">06</span>
+          </li>
+          <li class="skill card" data-hue="mocha" style="--hue:var(--mocha);--hue-soft:var(--mocha-soft)">
+            <span class="skill__ribbon" aria-hidden="true"></span>
+            <span class="skill__icon" aria-hidden="true"><img src="./public/ikon/skill-java.svg" alt="" width="34"
+                height="34"></span>
+            <h3 class="skill__name">Java</h3>
+            <p class="skill__cat">Bahasa</p>
+            <span class="skill__index">07</span>
+          </li>
+          <li class="skill card" data-hue="plum" style="--hue:var(--plum);--hue-soft:var(--plum-soft)">
+            <span class="skill__ribbon" aria-hidden="true"></span>
+            <span class="skill__icon" aria-hidden="true"><img src="./public/ikon/skill-mysql.svg" alt="" width="34"
+                height="34"></span>
+            <h3 class="skill__name">MySQL</h3>
+            <p class="skill__cat">Basis data</p>
+            <span class="skill__index">08</span>
+          </li>
+          <li class="skill card" data-hue="indigo" style="--hue:var(--indigo);--hue-soft:var(--indigo-soft)">
+            <span class="skill__ribbon" aria-hidden="true"></span>
+            <span class="skill__icon" aria-hidden="true"><img src="./public/ikon/skill-svelte.svg" alt="" width="34"
+                height="34"></span>
+            <h3 class="skill__name">Svelte</h3>
+            <p class="skill__cat">Framework</p>
+            <span class="skill__index">09</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== PROYEK ============================== -->
+    <section class="sec projects" id="proyek" style="--hd:664" tabindex="-1" aria-labelledby="projects-title">
+      <div class="frame">
+        <h2 class="sec-title projects__title" id="projects-title">Sedang dibangun</h2>
+        <svg class="squiggle projects__squiggle" viewBox="-2.5 -4 229.3 17" fill="none" aria-hidden="true"
+          focusable="false">
+          <path
+            d="M0 4.35 C19.33 -1.45 38.67 10.15 61.87 4.35 C85.07 -1.45 104.4 -1.45 127.6 4.35 C150.8 10.15 170.13 10.15 193.33 4.35 C216.53 -1.45 216.53 1.45 224.27 4.35"
+            stroke="currentColor" stroke-width="4.25" stroke-linecap="round" />
+        </svg>
+        <div class="projects__sub">
+          <p class="projects__note">Tiga hal yang sedang saya bangun.</p>
+          <img class="deco projects__smile" src="./public/ikon/senyum.svg" alt="" width="28" height="28" aria-hidden="true">
+        </div>
+
+        <div class="projects__grid">
+          <article class="project card" data-hue="rose" style="--hue:var(--rose);--hue-soft:var(--rose-soft)">
+            <div class="project__plaque">
+              <span class="project__ribbon" aria-hidden="true"></span>
+              <img class="project__icon" src="./public/ikon/proyek-1.svg" alt="" width="62" height="62" aria-hidden="true">
+              <span class="project__index" aria-hidden="true">01</span>
+              <img class="deco project__glint" src="./public/ikon/kilau-proyek-1.svg" alt="" width="22" height="22"
+                aria-hidden="true">
+            </div>
+            <span class="chip project__chip">Situs ini</span>
+            <h3 class="project__title">Portofolio pribadi</h3>
+            <p class="project__desc">Situs yang sedang Anda lihat, dibangun bertahap sambil belajar.</p>
+            <span class="project__rule" aria-hidden="true"></span>
+            <img class="deco project__status-glint" src="./public/ikon/kilau-status-proyek-1-desktop.svg" alt="" width="14"
+              height="14" aria-hidden="true">
+            <p class="project__status">Sedang dibangun</p>
+          </article>
+
+          <article class="project card" data-hue="amber" style="--hue:var(--amber);--hue-soft:var(--amber-soft)">
+            <div class="project__plaque">
+              <span class="project__ribbon" aria-hidden="true"></span>
+              <img class="project__icon" src="./public/ikon/proyek-2.svg" alt="" width="62" height="62" aria-hidden="true">
+              <span class="project__index" aria-hidden="true">02</span>
+              <img class="deco project__glint" src="./public/ikon/kilau-proyek-2.svg" alt="" width="22" height="22"
+                aria-hidden="true">
+            </div>
+            <span class="chip project__chip">Latihan</span>
+            <h3 class="project__title">Komponen UI pertama</h3>
+            <p class="project__desc">Latihan merancang tombol, kartu, dan formulir yang konsisten dan mudah dipakai.</p>
+            <span class="project__rule" aria-hidden="true"></span>
+            <img class="deco project__status-glint" src="./public/ikon/kilau-status-proyek-2-desktop.svg" alt="" width="14"
+              height="14" aria-hidden="true">
+            <p class="project__status">Sedang dibangun</p>
+          </article>
+
+          <article class="project card" data-hue="teal" style="--hue:var(--teal);--hue-soft:var(--teal-soft)">
+            <div class="project__plaque">
+              <span class="project__ribbon" aria-hidden="true"></span>
+              <img class="project__icon" src="./public/ikon/proyek-3.svg" alt="" width="62" height="62" aria-hidden="true">
+              <span class="project__index" aria-hidden="true">03</span>
+              <img class="deco project__glint" src="./public/ikon/kilau-proyek-3.svg" alt="" width="22" height="22"
+                aria-hidden="true">
+            </div>
+            <span class="chip project__chip">Catatan</span>
+            <h3 class="project__title">Catatan TypeScript</h3>
+            <p class="project__desc">Catatan belajar tipe dan antarmuka TypeScript, dirapikan sedikit demi sedikit.</p>
+            <span class="project__rule" aria-hidden="true"></span>
+            <img class="deco project__status-glint" src="./public/ikon/kilau-status-proyek-3.svg" alt="" width="14" height="14"
+              aria-hidden="true">
+            <p class="project__status">Sedang dibangun</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PENDIDIKAN ============================== -->
+    <section class="sec edu" id="pendidikan" style="--hd:672" tabindex="-1" aria-labelledby="edu-title">
+      <svg class="bg bg--d" viewBox="0 0 1440 672" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="egd0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(1329.22 -26.22) rotate(138.95) scale(933.03 350.4)">
+            <stop offset="0.000" stop-color="#7a52b0" stop-opacity="0.5151" />
+            <stop offset="0.063" stop-color="#7a52b0" stop-opacity="0.4844" />
+            <stop offset="0.125" stop-color="#7a52b0" stop-opacity="0.4536" />
+            <stop offset="0.188" stop-color="#7a52b0" stop-opacity="0.4227" />
+            <stop offset="0.250" stop-color="#7a52b0" stop-opacity="0.3917" />
+            <stop offset="0.313" stop-color="#7a52b0" stop-opacity="0.3605" />
+            <stop offset="0.375" stop-color="#7a52b0" stop-opacity="0.3293" />
+            <stop offset="0.438" stop-color="#7a52b0" stop-opacity="0.2978" />
+            <stop offset="0.500" stop-color="#7a52b0" stop-opacity="0.2662" />
+            <stop offset="0.563" stop-color="#7a52b0" stop-opacity="0.2345" />
+            <stop offset="0.625" stop-color="#7a52b0" stop-opacity="0.2025" />
+            <stop offset="0.688" stop-color="#7a52b0" stop-opacity="0.1702" />
+            <stop offset="0.750" stop-color="#7a52b0" stop-opacity="0.1376" />
+            <stop offset="0.813" stop-color="#7a52b0" stop-opacity="0.1047" />
+            <stop offset="0.875" stop-color="#7a52b0" stop-opacity="0.0711" />
+            <stop offset="0.938" stop-color="#7a52b0" stop-opacity="0.0368" />
+            <stop offset="1.000" stop-color="#7a52b0" stop-opacity="0.0000" />
+          </radialGradient>
+          <radialGradient id="egd1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(111.27 653.89) rotate(-16.08) scale(1516.06 155.83)">
+            <stop offset="0.000" stop-color="#c2567a" stop-opacity="0.4456" />
+            <stop offset="0.063" stop-color="#c2567a" stop-opacity="0.4180" />
+            <stop offset="0.125" stop-color="#c2567a" stop-opacity="0.3904" />
+            <stop offset="0.188" stop-color="#c2567a" stop-opacity="0.3628" />
+            <stop offset="0.250" stop-color="#c2567a" stop-opacity="0.3352" />
+            <stop offset="0.313" stop-color="#c2567a" stop-opacity="0.3075" />
+            <stop offset="0.375" stop-color="#c2567a" stop-opacity="0.2798" />
+            <stop offset="0.438" stop-color="#c2567a" stop-opacity="0.2521" />
+            <stop offset="0.500" stop-color="#c2567a" stop-opacity="0.2243" />
+            <stop offset="0.563" stop-color="#c2567a" stop-opacity="0.1966" />
+            <stop offset="0.625" stop-color="#c2567a" stop-opacity="0.1687" />
+            <stop offset="0.688" stop-color="#c2567a" stop-opacity="0.1409" />
+            <stop offset="0.750" stop-color="#c2567a" stop-opacity="0.1130" />
+            <stop offset="0.813" stop-color="#c2567a" stop-opacity="0.0850" />
+            <stop offset="0.875" stop-color="#c2567a" stop-opacity="0.0569" />
+            <stop offset="0.938" stop-color="#c2567a" stop-opacity="0.0286" />
+            <stop offset="1.000" stop-color="#c2567a" stop-opacity="0.0000" />
+          </radialGradient>
+        </defs>
+        <rect width="1440" height="672" fill="url(#egd0)" />
+        <rect width="1440" height="672" fill="url(#egd1)" />
+      </svg>
+      <svg class="bg bg--m" viewBox="0 0 390 836" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="egm0" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(383.42 6.72) rotate(112.44) scale(680.28 199.37)">
+            <stop offset="0.000" stop-color="#7a52b0" stop-opacity="0.5130" />
+            <stop offset="0.063" stop-color="#7a52b0" stop-opacity="0.4807" />
+            <stop offset="0.125" stop-color="#7a52b0" stop-opacity="0.4484" />
+            <stop offset="0.188" stop-color="#7a52b0" stop-opacity="0.4162" />
+            <stop offset="0.250" stop-color="#7a52b0" stop-opacity="0.3839" />
+            <stop offset="0.313" stop-color="#7a52b0" stop-opacity="0.3517" />
+            <stop offset="0.375" stop-color="#7a52b0" stop-opacity="0.3194" />
+            <stop offset="0.438" stop-color="#7a52b0" stop-opacity="0.2873" />
+            <stop offset="0.500" stop-color="#7a52b0" stop-opacity="0.2551" />
+            <stop offset="0.563" stop-color="#7a52b0" stop-opacity="0.2230" />
+            <stop offset="0.625" stop-color="#7a52b0" stop-opacity="0.1909" />
+            <stop offset="0.688" stop-color="#7a52b0" stop-opacity="0.1588" />
+            <stop offset="0.750" stop-color="#7a52b0" stop-opacity="0.1268" />
+            <stop offset="0.813" stop-color="#7a52b0" stop-opacity="0.0949" />
+            <stop offset="0.875" stop-color="#7a52b0" stop-opacity="0.0631" />
+            <stop offset="0.938" stop-color="#7a52b0" stop-opacity="0.0314" />
+            <stop offset="1.000" stop-color="#7a52b0" stop-opacity="0.0000" />
+          </radialGradient>
+          <radialGradient id="egm1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1"
+            gradientTransform="translate(-10.88 802.26) rotate(-50.32) scale(303.51 98.23)">
+            <stop offset="0.000" stop-color="#c2567a" stop-opacity="0.6350" />
+            <stop offset="0.063" stop-color="#c2567a" stop-opacity="0.5895" />
+            <stop offset="0.125" stop-color="#c2567a" stop-opacity="0.5445" />
+            <stop offset="0.188" stop-color="#c2567a" stop-opacity="0.5000" />
+            <stop offset="0.250" stop-color="#c2567a" stop-opacity="0.4560" />
+            <stop offset="0.313" stop-color="#c2567a" stop-opacity="0.4126" />
+            <stop offset="0.375" stop-color="#c2567a" stop-opacity="0.3697" />
+            <stop offset="0.438" stop-color="#c2567a" stop-opacity="0.3275" />
+            <stop offset="0.500" stop-color="#c2567a" stop-opacity="0.2860" />
+            <stop offset="0.563" stop-color="#c2567a" stop-opacity="0.2452" />
+            <stop offset="0.625" stop-color="#c2567a" stop-opacity="0.2053" />
+            <stop offset="0.688" stop-color="#c2567a" stop-opacity="0.1665" />
+            <stop offset="0.750" stop-color="#c2567a" stop-opacity="0.1288" />
+            <stop offset="0.813" stop-color="#c2567a" stop-opacity="0.0925" />
+            <stop offset="0.875" stop-color="#c2567a" stop-opacity="0.0580" />
+            <stop offset="0.938" stop-color="#c2567a" stop-opacity="0.0261" />
+            <stop offset="1.000" stop-color="#c2567a" stop-opacity="0.0000" />
+          </radialGradient>
+        </defs>
+        <rect width="390" height="836" fill="url(#egm0)" />
+        <rect width="390" height="836" fill="url(#egm1)" />
+      </svg>
+      <div class="ribbon ribbon--edu" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="frame">
+        <h2 class="sec-title edu__title" id="edu-title">Pendidikan</h2>
+        <svg class="squiggle edu__squiggle" viewBox="-2.5 -4 229.3 17" fill="none" aria-hidden="true" focusable="false">
+          <path
+            d="M0 4.35 C19.33 -1.45 38.67 10.15 61.87 4.35 C85.07 -1.45 104.4 -1.45 127.6 4.35 C150.8 10.15 170.13 10.15 193.33 4.35 C216.53 -1.45 216.53 1.45 224.27 4.35"
+            stroke="currentColor" stroke-width="4.25" stroke-linecap="round" />
+        </svg>
+        <p class="edu__sub">Riwayat pendidikan sedang disusun.</p>
+
+        <!-- dekorasi kiri-bawah & kanan-atas (desktop / mobile via CSS) -->
+        <img class="deco edu__deco edu__bunga" src="./public/ikon/bunga-pendidikan.svg" alt="" width="88" height="88"
+          aria-hidden="true">
+        <img class="deco edu__deco edu__kupu" src="./public/ikon/kupu-pendidikan.svg" alt="" width="56" height="56"
+          aria-hidden="true">
+        <img class="deco edu__deco edu__k1" src="./public/ikon/kilau-rose-butter-besar.svg" alt="" width="30" height="30"
+          aria-hidden="true">
+        <img class="deco edu__deco edu__k2" src="./public/ikon/kilau-bintang-16.svg" alt="" width="16" height="16"
+          aria-hidden="true">
+        <img class="deco edu__deco edu__k3" src="./public/ikon/kilau-bintang-11a.svg" alt="" width="11" height="11"
+          aria-hidden="true">
+        <img class="deco edu__deco edu__k4" src="./public/ikon/kilau-bintang-kecil.svg" alt="" width="13" height="13"
+          aria-hidden="true">
+        <img class="deco edu__deco edu__s1" src="./public/ikon/bintang-pendidikan-1.svg" alt="" width="18" height="18"
+          aria-hidden="true">
+        <img class="deco edu__deco edu__s2" src="./public/ikon/bintang-10.svg" alt="" width="10" height="10" aria-hidden="true">
+        <img class="deco edu__deco edu__s3" src="./public/ikon/bintang-12.svg" alt="" width="12" height="12" aria-hidden="true">
+
+        <article class="edu-card card">
+          <span class="ribbon ribbon--edu-card" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="tape edu-card__tape1" aria-hidden="true"></span>
+          <span class="tape edu-card__tape2" aria-hidden="true"></span>
+          <img class="deco edu-card__k1" src="./public/ikon/kilau-amber.svg" alt="" width="22" height="22" aria-hidden="true">
+          <img class="deco edu-card__k2" src="./public/ikon/kilau-kartu-kecil.svg" alt="" width="11" height="11"
+            aria-hidden="true">
+
+          <span class="chip edu-card__chip">Sedang disusun</span>
+          <h3 class="edu-card__title">Riwayat pendidikan</h3>
+          <p class="edu-card__intro">Catatan ini masih kosong. Saat detailnya siap, tiga bagian berikut akan terisi:</p>
+
+          <ol class="edu-card__rows">
+            <li class="edu-row" data-hue="amber" style="--hue:var(--amber);--hue-soft:var(--amber-soft)">
+              <span class="edu-row__icon" aria-hidden="true"><img src="./public/ikon/pendidikan-baris-1.svg" alt="" width="24"
+                  height="24"></span>
+              <h4 class="edu-row__title">Institusi</h4>
+              <p class="edu-row__desc">Nama sekolah atau kampus.</p>
+              <span class="edu-row__status">Menyusul</span>
+            </li>
+            <li class="edu-row" data-hue="rose" style="--hue:var(--rose);--hue-soft:var(--rose-soft)">
+              <span class="edu-row__icon" aria-hidden="true"><img src="./public/ikon/pendidikan-baris-2.svg" alt="" width="24"
+                  height="24"></span>
+              <h4 class="edu-row__title">Program</h4>
+              <p class="edu-row__desc">Jurusan atau bidang studi.</p>
+              <span class="edu-row__status">Menyusul</span>
+            </li>
+            <li class="edu-row" data-hue="teal" style="--hue:var(--teal);--hue-soft:var(--teal-soft)">
+              <span class="edu-row__icon" aria-hidden="true"><img src="./public/ikon/pendidikan-baris-3.svg" alt="" width="24"
+                  height="24"></span>
+              <h4 class="edu-row__title">Tahun</h4>
+              <p class="edu-row__desc">Periode atau status studi.</p>
+              <span class="edu-row__status">Menyusul</span>
+            </li>
+          </ol>
+
+          <div class="edu-card__foot">
+            <img src="./public/ikon/kilau-amber-kecil.svg" alt="" width="13" height="13" aria-hidden="true">
+            <p>Akan diperbarui saat datanya tersedia.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== KONTAK ============================== -->
+    <section class="sec contact" id="kontak" style="--hd:764" tabindex="-1" aria-labelledby="contact-title">
+      <div class="frame">
+        <h2 class="sec-title contact__title" id="contact-title">Hubungi saya</h2>
+        <svg class="squiggle contact__squiggle" viewBox="-2.5 -4 229.3 17" fill="none" aria-hidden="true"
+          focusable="false">
+          <path
+            d="M0 4.35 C19.33 -1.45 38.67 10.15 61.87 4.35 C85.07 -1.45 104.4 -1.45 127.6 4.35 C150.8 10.15 170.13 10.15 193.33 4.35 C216.53 -1.45 216.53 1.45 224.27 4.35"
+            stroke="currentColor" stroke-width="4.25" stroke-linecap="round" />
+        </svg>
+
+        <span class="icon-circle contact__msg-circle" aria-hidden="true"><img src="./public/ikon/pesan-kontak.svg" alt=""
+            width="32" height="32"></span>
+        <img class="deco contact__glint" src="./public/ikon/kilau-amber.svg" alt="" width="22" height="22" aria-hidden="true">
+
+        <p class="contact__invite">Punya pertanyaan atau ide? Kirim pesan, mari berdiskusi.</p>
+        <span class="contact__rule" aria-hidden="true"></span>
+        <div class="contact__meta">
+          <span class="icon-circle contact__env-circle" aria-hidden="true"><img src="./public/ikon/amplop.svg" alt="" width="24"
+              height="24"></span>
+          <p class="contact__label">Formulir kontak</p>
+        </div>
+        <p class="contact__reply">Balasan dikirim ke alamat email yang Anda cantumkan.</p>
+
+        <div class="form-card card">
+          <form class="form" id="contact-form" action="" method="post" novalidate>
+            <span class="form-card__border" aria-hidden="true"></span>
+            <span class="ribbon ribbon--form" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+
+            <div class="field field--name field--half">
+              <label class="field__label" for="nama">Nama</label>
+              <input class="field__control" id="nama" name="name" type="text" placeholder="Nama lengkap" required
+                minlength="2" maxlength="80" autocomplete="name" aria-describedby="nama-error">
+              <span class="field__line" aria-hidden="true"></span>
+              <small class="field__error" id="nama-error" hidden></small>
+            </div>
+
+            <div class="field field--email field--half">
+              <label class="field__label" for="email">Email</label>
+              <input class="field__control" id="email" name="email" type="email" placeholder="nama@email.com" required
+                maxlength="254" autocomplete="email" inputmode="email" aria-describedby="email-error">
+              <span class="field__line" aria-hidden="true"></span>
+              <small class="field__error" id="email-error" hidden></small>
+            </div>
+
+            <div class="field field--subject">
+              <label class="field__label" for="subjek">Subjek</label>
+              <input class="field__control" id="subjek" name="subject" type="text"
+                placeholder="Topik yang ingin dibahas" required minlength="3" maxlength="120"
+                aria-describedby="subjek-error">
+              <span class="field__line" aria-hidden="true"></span>
+              <small class="field__error" id="subjek-error" hidden></small>
+            </div>
+
+            <div class="field field--message">
+              <label class="field__label" for="pesan">Pesan</label>
+              <textarea class="field__control" id="pesan" name="message" rows="3"
+                placeholder="Tulis pesan Anda di sini..." required minlength="10" maxlength="500"
+                aria-describedby="pesan-error pesan-counter"></textarea>
+              <span class="field__counter" id="pesan-counter" aria-live="off">0/500</span>
+              <small class="field__error" id="pesan-error" hidden></small>
+            </div>
+
+            <div class="field field--consent">
+              <input class="checkbox" id="consent" name="consent" type="checkbox" required
+                aria-describedby="consent-error">
+              <label class="field__consent-label" for="consent">Saya setuju untuk dihubungi melalui email.</label>
+              <small class="field__error" id="consent-error" hidden></small>
+            </div>
+
+            <!-- honeypot anti-spam: tersembunyi dari manusia & pembaca layar -->
+            <div class="hp" aria-hidden="true">
+              <label for="company">Perusahaan</label>
+              <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn--send" type="submit" id="submit-btn">
+              <span class="btn--send__label">Kirim</span>
+              <img src="./public/ikon/kirim.svg" alt="" width="18" height="18" aria-hidden="true">
+            </button>
+
+            <p class="form__status form__status--ok" id="form-ok" role="status" aria-live="polite"></p>
+            <p class="form__status form__status--err" id="form-err" role="alert"></p>
+
+            <p class="form__recaptcha">Situs ini dilindungi oleh reCAPTCHA dan berlaku <a
+                href="./kebijakan-privasi.html">Kebijakan Privasi</a> serta <a href="https://policies.google.com/terms"
+                target="_blank" rel="noopener noreferrer">Ketentuan Layanan</a>.</p>
+            <noscript>
+              <p class="form__noscript">Formulir ini memerlukan JavaScript. Silakan hubungi lewat email.</p>
+            </noscript>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="footer" style="--hd:168">
+    <div class="ribbon ribbon--footer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="frame footer__frame">
+      <a class="footer__brand" href="#top">Masyrafiyah</a>
+      <img class="deco footer__heart" src="./public/ikon/hati-footer.svg" alt="" width="22" height="22" aria-hidden="true">
+      <p class="footer__copy">© 2026 Masyrafiyah. Seluruh hak cipta dilindungi.</p>
+      <nav class="footer__links" aria-label="Kebijakan">
+        <a href="./kebijakan-privasi.html" style="--ul:var(--teal)">Kebijakan Privasi</a>
+        <a href="./kebijakan-cookie.html" style="--ul:var(--rose)">Kebijakan Cookie</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+
+</html>
